@@ -3923,10 +3923,7 @@
           "replacement_id": "mistral-small-2603"
         }
       ]
-    }
-  }
-}
-,
+    },
     "seb-ai": {
       "label": "Seb AI",
       "endpoints": {
@@ -4021,3 +4018,5 @@
         }
       ]
     }
+  }
+}
