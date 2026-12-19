@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "updated_at": "2026-08-30T02:07:38.000000Z",
+  "updated_at": "2026-12-19T19:08:00.000000Z",
   "providers": {
     "google": {
       "label": "Google Gemini",
@@ -3926,3 +3926,98 @@
     }
   }
 }
+,
+    "seb-ai": {
+      "label": "Seb AI",
+      "endpoints": {
+        "global": {
+          "label": "Seb AI",
+          "region": "global",
+          "base_url": "https://sebaioffical.lovable.app/api/sebaiapi",
+          "price_currency": "GBP",
+          "docs_url": "https://sebaioffical.lovable.app/docs"
+        }
+      },
+      "models": [
+        {
+          "id": "seb-ai-s1-mini",
+          "name": "Seb AI S1 Mini",
+          "description": "compact free",
+          "supports_tools": true,
+          "context_length": null,
+          "input_price": 0.08,
+          "output_price": 0.2,
+          "supports_reasoning": true
+        },
+        {
+          "id": "seb-ai-s1",
+          "name": "Seb AI S1",
+          "description": "balanced",
+          "supports_tools": true,
+          "context_length": null,
+          "input_price": 0.1,
+          "output_price": 0.3,
+          "supports_reasoning": true
+        },
+        {
+          "id": "seb-ai-s1-pro",
+          "name": "Seb AI S1 Pro",
+          "description": "technical",
+          "supports_tools": true,
+          "context_length": null,
+          "input_price": 0.15,
+          "output_price": 0.45,
+          "supports_reasoning": true
+        },
+        {
+          "id": "seb-ai-s2",
+          "name": "Seb AI S2",
+          "description": "rapid concise",
+          "supports_tools": true,
+          "context_length": null,
+          "input_price": 0.12,
+          "output_price": 0.35,
+          "supports_reasoning": true
+        },
+        {
+          "id": "seb-ai-coder",
+          "name": "Seb AI Coder",
+          "description": "code-focused",
+          "supports_tools": true,
+          "context_length": null,
+          "input_price": 0.25,
+          "output_price": 0.8,
+          "supports_reasoning": true
+        },
+        {
+          "id": "seb-ai-s3",
+          "name": "Seb AI S3",
+          "description": "Advanced",
+          "supports_tools": true,
+          "context_length": null,
+          "input_price": 0.4,
+          "output_price": 1.2,
+          "supports_reasoning": true
+        },
+        {
+          "id": "seb-ai-s4",
+          "name": "Seb AI S4",
+          "description": "flagship",
+          "supports_tools": true,
+          "context_length": null,
+          "input_price": 1.25,
+          "output_price": 3.75,
+          "supports_reasoning": true
+        },
+        {
+          "id": "seb-ai-s4-1",
+          "name": "Seb AI S4.1",
+          "description": "expanded flagship",
+          "supports_tools": true,
+          "context_length": null,
+          "input_price": 1.5,
+          "output_price": 4.5,
+          "supports_reasoning": true
+        }
+      ]
+    }
